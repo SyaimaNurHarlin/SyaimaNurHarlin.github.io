@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Portfolio | Syaima Nur Harlin</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sdg3: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                        },
+                        luna: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling custom adjustments */
+        section {
+            scroll-margin-top: 5rem;
+        }
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem;
+        }
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- HEADER / HERO SECTION -->
+    <header id="home" class="relative bg-gradient-to-br from-sdg3-900 via-sdg3-700 to-luna-700 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(244,63,94,0.15),transparent)] pointer-events-none"></div>
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-32 relative z-10">
+            <div class="grid md:grid-cols-12 gap-8 items-center">
+                <div class="md:col-span-8 space-y-6">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-sdg3-600/30 text-sdg3-100 border border-sdg3-500/30 backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        SDG 3: Good Health & Well-being
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">
+                        SYAIMA NUR HARLIN <br class="hidden md:inline">BT SHAMSHUL AZRI
+                    </h1>
+                    <p class="text-xl text-emerald-100 font-medium">
+                        A210288 &bull; SOFTWARE ENGINEERING
+                    </p>
+                    <div class="p-6 bg-white/10 backdrop-blur-md rounded-2xl border border-white/10 shadow-xl max-w-2xl">
+                        <h2 class="text-lg font-bold text-luna-100 mb-2">LunaLog</h2>
+                        <p class="text-sm md:text-base text-slate-100 leading-relaxed">
+                            LunaLog is a minimalist, privacy-first menstrual health and ovulation tracker designed to empower users through body literacy. Developed under the framework of SDG 3 (Good Health and Well-being), the app focuses on providing a calm, feminine, and intuitive user experience that removes the clutter often found in mainstream health apps.
+                        </p>
+                    </div>
+                </div>
+                <div class="md:col-span-4 bg-white/5 backdrop-blur-sm p-6 rounded-2xl border border-white/10 space-y-4">
+                    <h3 class="text-xs uppercase tracking-wider text-emerald-300 font-bold">Academic Profile</h3>
+                    <div class="space-y-3 text-sm">
+                        <div>
+                            <span class="block text-emerald-200 text-xs">Instructor</span>
+                            <span class="font-semibold text-white">DR NAZATUL AINI</span>
+                        </div>
+                        <div>
+                            <span class="block text-emerald-200 text-xs">Year of Study</span>
+                            <span class="font-semibold text-white">2026</span>
+                        </div>
+                        <div>
+                            <span class="block text-emerald-200 text-xs">SDG Focus Statement</span>
+                            <span class="font-semibold text-white text-xs block leading-relaxed">
+                                LunaLog directly supports SDG 3 by providing women with an accessible, private, and holistic tool to monitor, understand, and manage their reproductive and mental health seamlessly.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STICKY NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <a href="#home" class="flex items-center gap-2 text-luna-600 font-black text-xl tracking-wider">
+                    <span>🌙</span> LUNALOG
+                </a>
+                <div class="hidden md:flex space-x-1">
+                    <a href="#home" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Home</a>
+                    <a href="#labs" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Labs</a>
+                    <a href="#projects" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Projects</a>
+                    <a href="#reflection" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Reflection</a>
+                    <a href="#skills" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Skills</a>
+                    <a href="#resources" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-luna-600 hover:bg-luna-50 transition-colors">Resources</a>
+                </div>
+                <!-- Mobile Navigation Menu Toggle button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 hover:text-luna-600 focus:outline-none" aria-label="Toggle navigation menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-2">
+            <a href="#home" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Home</a>
+            <a href="#labs" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Labs</a>
+            <a href="#projects" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Projects</a>
+            <a href="#reflection" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Reflection</a>
+            <a href="#skills" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Skills</a>
+            <a href="#resources" class="block px-4 py-2 text-sm font-medium text-slate-600 hover:bg-luna-50 hover:text-luna-600 rounded-lg">Resources</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 space-y-24">
+
+        <!-- LABS SECTION -->
+        <section id="labs" class="space-y-8">
+            <div class="border-l-4 border-sdg3-600 pl-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900">LAB TASKS</h2>
+                <p class="text-slate-500 mt-1">Milestones and foundational learning units across mobile design paradigm.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Lab 1 Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4">
+                            <span class="text-xs font-bold text-sdg3-600 uppercase tracking-widest block mb-1">Lab 1</span>
+                            <h3 class="text-xl font-bold text-slate-900">User Interface Basics</h3>
+                            <p class="text-slate-600 text-sm mt-2">Designing declarative UI layouts utilizing Jetpack Compose columns, rows, and boxes.</p>
+                        </div>
+                        <div class="px-6">
+                            <div class="iframe-container">
+                                <iframe src="https://www.youtube.com/embed/pSodS_YZ3g0" title="Lab 1 Video Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 border-t border-slate-100 mt-6 rounded-b-2xl">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase mb-2">Reflection</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">
+                            Developing the basic UI forced me to shift my mental model toward modern declarative UI patterns with Jetpack Compose. I learned how to structure layouts dynamically, ensuring a clean and modern interface that aligns with our goal of a minimalist, clutter-free user experience.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lab 2 Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4">
+                            <span class="text-xs font-bold text-sdg3-600 uppercase tracking-widest block mb-1">Lab 2</span>
+                            <h3 class="text-xl font-bold text-slate-900">Interaction & State</h3>
+                            <p class="text-slate-600 text-sm mt-2">Managing user inputs, dynamic variables, state hoisting, and event handling.</p>
+                        </div>
+                        <div class="px-6">
+                            <div class="iframe-container">
+                                <iframe src="https://www.youtube.com/embed/lP3h359MMbs" title="Lab 2 Video Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 border-t border-slate-100 mt-6 rounded-b-2xl">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase mb-2">Reflection</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">
+                            Implementing interactions and state management highlighted the importance of predictable unidirectional data flow. I mastered handling user state changes seamlessly, turning a static visual mockup into a responsive, touch-friendly menstrual cycle logger.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lab 3 Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4">
+                            <span class="text-xs font-bold text-sdg3-600 uppercase tracking-widest block mb-1">Lab 3</span>
+                            <h3 class="text-xl font-bold text-slate-900">Material Design 3</h3>
+                            <p class="text-slate-600 text-sm mt-2">Enforcing accessible themes, customized color tokens, and advanced typography.</p>
+                        </div>
+                        <div class="px-6">
+                            <div class="iframe-container">
+                                <iframe src="https://www.youtube.com/embed/gauQfdrmGic" title="Lab 3 Video Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 border-t border-slate-100 mt-6 rounded-b-2xl">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase mb-2">Reflection</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">
+                            By incorporating Material Design 3 guidelines, I elevated the app's visual accessibility and professional feel. I utilized unified color tokens, customized themes, and modern card styling to create a comforting, inclusive atmosphere for health tracking.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lab 4 Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4">
+                            <span class="text-xs font-bold text-sdg3-600 uppercase tracking-widest block mb-1">Lab 4</span>
+                            <h3 class="text-xl font-bold text-slate-900">Navigation Systems</h3>
+                            <p class="text-slate-600 text-sm mt-2">Creating safe route transitions, multi-screen destination flows, and deep-linking.</p>
+                        </div>
+                        <div class="px-6">
+                            <div class="iframe-container">
+                                <iframe src="https://www.youtube.com/embed/sZRalOkMESQ" title="Lab 4 Video Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 border-t border-slate-100 mt-6 rounded-b-2xl">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase mb-2">Reflection</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">
+                            Designing the application navigation using Jetpack Compose Navigation allowed me to construct a clean, multi-screen user journey. I focused on building intuitive tab-bar transitions that minimize user friction during moments of high stress.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lab 5 Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4">
+                            <span class="text-xs font-bold text-sdg3-600 uppercase tracking-widest block mb-1">Lab 5</span>
+                            <h3 class="text-xl font-bold text-slate-900">Room Database Architecture</h3>
+                            <p class="text-slate-600 text-sm mt-2">Implementing structured DAOs, background worker pipelines, and local cache strategies.</p>
+                        </div>
+                        <div class="px-6">
+                            <div class="iframe-container">
+                                <iframe src="https://www.youtube.com/embed/w-x4oN0-vMk" title="Lab 5 Video Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 border-t border-slate-100 mt-6 rounded-b-2xl">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase mb-2">Reflection</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">
+                            Integrating Room Database for offline data persistence was crucial for establishing a privacy-first experience. I learned to model menstrual cycle schemas, execute robust DAOs, and keep sensitive personal data stored safely and locally on the user's device.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="space-y-8">
+            <div class="border-l-4 border-luna-600 pl-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900">FEATURED PROJECTS</h2>
+                <p class="text-slate-500 mt-1">Holistic app implementations combining advanced technical layers with real societal outcomes.</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Project 1 Card -->
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
+                    <div class="p-8 lg:p-12 lg:col-span-7 flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-luna-600 bg-luna-50 border border-luna-100 px-3 py-1 rounded-full uppercase tracking-wider">Project 1</span>
+                                <span class="text-xs font-semibold text-slate-400">Core Engine Integration</span>
+                            </div>
+                            <h3 class="text-3xl font-black text-slate-900">LunaLog (Menstrual Tracker Engine)</h3>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Problem Statement</h4>
+                                <p class="text-slate-600 leading-relaxed text-sm">
+                                    Most existing menstrual health applications are primarily designed as passive data-logging tools, focusing almost exclusively on fertility and biological dates. This narrow approach neglects the holistic nature of women’s health, where physiological changes are deeply intertwined with mental stress, sleep quality, and emotional stability. Current solutions fail to provide integrated, real-time support, forcing users to switch between multiple apps to manage their physical cycle and their mental well-being.
+                                </p>
+                            </div>
+                            <div class="p-6 bg-luna-50/50 rounded-2xl border border-luna-100/50">
+                                <h4 class="text-xs font-bold text-luna-700 uppercase tracking-wider mb-1.5">Lessons Learned</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed italic">
+                                    Integrating offline-first databases with a multi-page interactive UI taught me how to handle real-time state synchronization gracefully. I discovered the critical importance of secure local storage in health apps and learned how to build accessible graphs using custom Compose Canvas drawing.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-slate-100">
+                            <a href="https://github.com/SyaimaNurHarlin/A210288_Syaima_DrNazatulAini_Project1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-medium transition-colors text-sm shadow-md">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.483 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path>
+                                </svg>
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900 p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-slate-800">
+                        <span class="text-xs uppercase text-slate-400 font-semibold tracking-wider mb-2 block">Video Demonstration</span>
+                        <div class="iframe-container">
+                            <iframe src="https://www.youtube.com/embed/UJn9IGiURIE" title="Project 1 Demo Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 Card -->
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
+                    <div class="p-8 lg:p-12 lg:col-span-7 flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-luna-600 bg-luna-50 border border-luna-100 px-3 py-1 rounded-full uppercase tracking-wider">Project 2</span>
+                                <span class="text-xs font-semibold text-slate-400">Cloud Sync & Smart Sensor Engine</span>
+                            </div>
+                            <h3 class="text-3xl font-black text-slate-900">LunaLog Pro</h3>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Problem Statement</h4>
+                                <p class="text-slate-600 leading-relaxed text-sm">
+                                    While offline logging guarantees optimal privacy, users require optional multi-device backup systems to secure their data against device failures. Additionally, without automated ambient sensing capabilities, correlating sudden daily physical stress patterns with physiological cycle fluctuations remains a highly manual, error-prone, and taxing job for the user.
+                                </p>
+                            </div>
+                            <div class="p-6 bg-luna-50/50 rounded-2xl border border-luna-100/50">
+                                <h4 class="text-xs font-bold text-luna-700 uppercase tracking-wider mb-1.5">Lessons Learned</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed italic">
+                                    By integrating Firebase Firestore and device-level ambient sensors, I learned how to build robust, secure cloud-sync pipelines that respect user opt-in privacy. I also mastered using Android SensorManager to detect activity and correlate movement with stress logs, creating a truly holistic health assistant.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-slate-100">
+                            <a href="https://github.com/SyaimaNurHarlin/A210288_Syaima_DrNazatulAini_Project2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-medium transition-colors text-sm shadow-md">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.483 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path>
+                                </svg>
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900 p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-slate-800">
+                        <span class="text-xs uppercase text-slate-400 font-semibold tracking-wider mb-2 block">Video Demonstration</span>
+                        <div class="iframe-container">
+                            <iframe src="https://www.youtube.com/embed/w-x4oN0-vMk" title="Project 2 Demo Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFLECTION SECTION -->
+        <section id="reflection" class="bg-gradient-to-br from-slate-900 to-slate-950 text-white rounded-3xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(22,163,74,0.1),transparent)] pointer-events-none"></div>
+            <div class="max-w-3xl space-y-6 relative z-10">
+                <span class="text-xs font-bold text-sdg3-600 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full uppercase tracking-wider">Course Synthesis</span>
+                <h2 class="text-3xl font-black tracking-tight">Reflection & Learning Journey</h2>
+                <p class="text-slate-300 text-base md:text-lg leading-relaxed">
+                    This entire module has been transformative, taking me from basic layout design to building complex, reactive, and secure mobile architectures. I have gained a deep appreciation for user-centered design, realizing that accessible and private health tech can profoundly impact daily lives. This portfolio represents not just technical milestones, but my growth as an empathetic software engineer dedicated to social good through SDG 3.
+                </p>
+                <div class="flex items-center gap-4 pt-4">
+                    <div class="w-12 h-12 rounded-full bg-luna-600/20 border border-luna-500/30 flex items-center justify-center text-xl">
+                        💡
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-400 uppercase">Core Philosophy</span>
+                        <span class="font-bold text-white text-sm">Technology that empowers and protects women's health.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="space-y-8">
+            <div class="border-l-4 border-sdg3-600 pl-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900">SKILLS & TECH STACK</h2>
+                <p class="text-slate-500 mt-1">Acquired toolkits, programming languages, and mobile system environments.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Skill 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">⚡</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Kotlin</h4>
+                        <span class="text-xs text-slate-500">Language Core</span>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">🎨</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Jetpack Compose</h4>
+                        <span class="text-xs text-slate-500">Declarative UI</span>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">💾</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Room</h4>
+                        <span class="text-xs text-slate-500">Local Cache DB</span>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">☁️</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Firestore</h4>
+                        <span class="text-xs text-slate-500">Cloud Sync DB</span>
+                    </div>
+                </div>
+                <!-- Skill 5 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">📡</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Retrofit</h4>
+                        <span class="text-xs text-slate-500">API Integration</span>
+                    </div>
+                </div>
+                <!-- Skill 6 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">📷</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">CameraX</h4>
+                        <span class="text-xs text-slate-500">Hardware Access</span>
+                    </div>
+                </div>
+                <!-- Skill 7 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">🧠</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900">ML Kit</h4>
+                        <span class="text-xs text-slate-500">Local Machine AI</span>
+                    </div>
+                </div>
+                <!-- Skill 8 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 flex items-center gap-3 shadow-sm">
+                    <span class="text-2xl">📱</span>
+                    <!-- Note: SensorManager was used to build ambient tracking -->
+                    <div>
+                        <h4 class="font-bold text-slate-900">SensorManager</h4>
+                        <span class="text-xs text-slate-500">Android Sensors</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESOURCES SECTION -->
+        <section id="resources" class="space-y-8">
+            <div class="border-l-4 border-luna-600 pl-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900">RESOURCES & ATTRIBUTIONS</h2>
+                <p class="text-slate-500 mt-1">Tools, frameworks, and support channels leveraged during research and development.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- APIs & Libraries Used -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 space-y-4 shadow-sm">
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <span class="text-lg">📦</span> APIs & Libraries Used
+                    </h3>
+                    <ul class="space-y-2.5 text-slate-600 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="text-sdg3-600 font-bold">&#10003;</span>
+                            <span><strong>Android Jetpack Compose:</strong> Google's modern declarative UI framework for native layout engineering.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-sdg3-600 font-bold">&#10003;</span>
+                            <span><strong>Room Persistence:</strong> Local SQLite abstraction layer ensuring offline storage and data privacy.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-sdg3-600 font-bold">&#10003;</span>
+                            <span><strong>Firebase Firestore:</strong> NoSQL cloud-hosted database for secure real-time cross-device user synchronization.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-sdg3-600 font-bold">&#10003;</span>
+                            <span><strong>Retrofit & OkHttp:</strong> Standard REST client used to parse health updates and cycle advice articles.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- AI Assistance Acknowledgements -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 space-y-4 shadow-sm">
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <span class="text-lg">🤖</span> AI Assistance Acknowledgement
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Artificial Intelligence played an essential role during the development of both the mobile code base and this e-Portfolio website. Large language models (LLMs) were consulted to:
+                    </p>
+                    <ul class="space-y-2 text-slate-600 text-sm list-disc pl-5">
+                        <li>Refine Room Database schema modeling for menstrual and emotional logs.</li>
+                        <li>Brainstorm intuitive state hoisting strategies inside Jetpack Compose screens.</li>
+                        <li>Format clean CSS, construct semantic responsive navigation, and polish e-Portfolio copy.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 mt-24">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-sm">
+            <div class="text-center md:text-left space-y-1">
+                <p class="text-white font-semibold">SYAIMA NUR HARLIN BT SHAMSHUL AZRI</p>
+                <p class="text-xs text-slate-500">Matric: A210288 &bull; Instructor: Dr Nazatul Aini</p>
+            </div>
+            <div class="text-center md:text-right space-y-1">
+                <p>&copy; 2026 Student e-Portfolio. All Rights Reserved.</p>
+                <p class="text-xs text-slate-500">Created for Software Engineering (SDG 3 Domain)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE NAV DRAWER SCRIPT -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking a link
+        const links = menu.querySelectorAll('a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
