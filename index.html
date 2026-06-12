@@ -117,67 +117,73 @@
 </head>
 <body class="bg-gradient-to-b from-pastel-pink-50 via-pastel-purple-50 to-pastel-blue-50 text-slate-800 font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-pastel-pink-200">
 
-    <!-- FLOATING DECORATIVE PASTEL BLOBS -->
-    <div class="absolute top-10 left-[-10%] w-72 h-72 rounded-full bg-pastel-pink-200/40 blur-3xl pointer-events-none animate-float-1"></div>
-    <div class="absolute top-[40%] right-[-5%] w-80 h-80 rounded-full bg-pastel-purple-200/40 blur-3xl pointer-events-none animate-float-2"></div>
-    <div class="absolute bottom-[20%] left-[-5%] w-96 h-96 rounded-full bg-pastel-blue-200/30 blur-3xl pointer-events-none animate-float-3"></div>
+    <!-- MASTER VIEWPORT CONTAINER (Ensures absolute layout lock on mobile/tablet screens) -->
+    <div class="w-full min-h-screen flex flex-col overflow-x-hidden relative bg-gradient-to-b from-pastel-pink-50 via-pastel-purple-50 to-pastel-blue-50">
 
-    <!-- TOP NAVIGATION BAR -->
-    <nav class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-pastel-pink-100 shadow-sm transition-all duration-300">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="flex items-center justify-between h-16">
-                <a href="#home" class="flex items-center gap-2 text-pastel-pink-500 font-black text-lg tracking-wider hover:scale-105 transition-transform">
-                    <span>🌙</span> LUNALOG
-                </a>
-                <div class="hidden md:flex space-x-1">
-                    <a href="#home" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Home</a>
-                    <a href="#labs" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Labs</a>
-                    <a href="#projects" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Projects</a>
-                    <a href="#reflection" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Reflection</a>
-                    <a href="#skills" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Skills</a>
-                    <a href="#resources" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Resources</a>
-                </div>
-                <!-- Mobile Navigation Menu Toggle button -->
-                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 hover:text-pastel-pink-500 transition-colors focus:outline-none" aria-label="Toggle navigation menu">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                </button>
-            </div>
-            <!-- Mobile Dropdown Menu -->
-            <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 py-4 space-y-1.5 bg-white/95 rounded-b-2xl">
-                <a href="#home" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Home</a>
-                <a href="#labs" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Labs</a>
-                <a href="#projects" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Projects</a>
-                <a href="#reflection" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Reflection</a>
-                <a href="#skills" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Skills</a>
-                <a href="#resources" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Resources</a>
-            </div>
+        <!-- FLOATING DECORATIVE PASTEL BLOBS (Contained within absolute wrapper to prevent mobile overflow) -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+            <div class="absolute top-10 left-[-10%] w-72 h-72 rounded-full bg-pastel-pink-200/40 blur-3xl animate-float-1"></div>
+            <div class="absolute top-[40%] right-[-5%] w-80 h-80 rounded-full bg-pastel-purple-200/40 blur-3xl animate-float-2"></div>
+            <div class="absolute bottom-[20%] left-[-5%] w-96 h-96 rounded-full bg-pastel-blue-200/30 blur-3xl animate-float-3"></div>
         </div>
-    </nav>
 
-    <!-- HEADER / HERO SECTION -->
-    <header id="home" class="relative overflow-hidden pt-12 pb-24 px-6 z-10">
-        <!-- Floating emojis for sweet pastel vibes -->
-        <div class="absolute top-12 left-10 text-3xl animate-bounce-subtle pointer-events-none hidden md:block">🌸</div>
-        <div class="absolute top-48 right-12 text-3xl animate-float-slow pointer-events-none hidden md:block">🌙</div>
-        <div class="absolute bottom-12 left-[20%] text-2xl animate-float-medium pointer-events-none hidden md:block">✨</div>
-        <div class="absolute bottom-24 right-[25%] text-3xl animate-float-fast pointer-events-none hidden md:block">🎀</div>
+        <!-- TOP NAVIGATION BAR -->
+        <nav class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-pastel-pink-100 shadow-sm transition-all duration-300">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="flex items-center justify-between h-16">
+                    <a href="#home" class="flex items-center gap-2 text-pastel-pink-500 font-black text-lg tracking-wider hover:scale-105 transition-transform">
+                        <span>🌙</span> LUNALOG
+                    </a>
+                    <!-- Changed breakpoint to lg:flex to prevent wrapping on medium tablet screens -->
+                    <div class="hidden lg:flex space-x-1">
+                        <a href="#home" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Home</a>
+                        <a href="#labs" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Labs</a>
+                        <a href="#projects" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Projects</a>
+                        <a href="#reflection" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Reflection</a>
+                        <a href="#skills" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Skills</a>
+                        <a href="#resources" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Resources</a>
+                    </div>
+                    <!-- Mobile Navigation Menu Toggle button (Now active up to lg screens) -->
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-pastel-pink-500 transition-colors focus:outline-none" aria-label="Toggle navigation menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+                <!-- Mobile Dropdown Menu -->
+                <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 py-4 space-y-1.5 bg-white/95 rounded-b-2xl">
+                    <a href="#home" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Home</a>
+                    <a href="#labs" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Labs</a>
+                    <a href="#projects" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Projects</a>
+                    <a href="#reflection" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Reflection</a>
+                    <a href="#skills" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Skills</a>
+                    <a href="#resources" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Resources</a>
+                </div>
+            </div>
+        </nav>
 
-        <div class="max-w-6xl mx-auto relative z-10">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <!-- Main Header Text -->
-                <div class="md:col-span-8 space-y-6">
-                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold bg-white/70 text-pastel-purple-600 border border-pastel-purple-200 shadow-sm backdrop-blur-md animate-sparkle-slow">
-                        <span class="w-2.5 h-2.5 rounded-full bg-pastel-pink-500 animate-ping"></span>
-                        🌸 SDG 3: Good Health & Well-being
-                    </span>
-                    <!-- Scaled down name sizes to 2xl on mobile and 4xl on desktop -->
-                    <h1 class="text-2xl md:text-4xl font-black tracking-tight text-slate-900 leading-tight">
-                        SYAIMA NUR HARLIN <br>
-                        <span class="bg-gradient-to-r from-pastel-pink-500 via-pastel-purple-600 to-pastel-blue-400 bg-clip-text text-transparent">BT SHAMSHUL AZRI</span>
-                    </h1>
-                    <p class="text-sm md:text-base text-pastel-purple-950/80 font-bold tracking-wide">
-                        🎓 A210288 &bull; SOFTWARE ENGINEERING
-                    </p>
+        <!-- HEADER / HERO SECTION -->
+        <header id="home" class="relative overflow-hidden pt-12 pb-24 px-6 z-10 w-full">
+            <!-- Floating emojis for sweet pastel vibes -->
+            <div class="absolute top-12 left-10 text-3xl animate-bounce-subtle pointer-events-none hidden md:block">🌸</div>
+            <div class="absolute top-48 right-12 text-3xl animate-float-slow pointer-events-none hidden md:block">🌙</div>
+            <div class="absolute bottom-12 left-[20%] text-2xl animate-float-medium pointer-events-none hidden md:block">✨</div>
+            <div class="absolute bottom-24 right-[25%] text-3xl animate-float-fast pointer-events-none hidden md:block">🎀</div>
+
+            <div class="max-w-6xl mx-auto relative z-10">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <!-- Main Header Text -->
+                    <div class="md:col-span-8 space-y-6">
+                        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold bg-white/70 text-pastel-purple-600 border border-pastel-purple-200 shadow-sm backdrop-blur-md animate-sparkle-slow">
+                            <span class="w-2.5 h-2.5 rounded-full bg-pastel-pink-500 animate-ping"></span>
+                            🌸 SDG 3: Good Health & Well-being
+                        </span>
+                        <!-- Scaled down name sizes to 2xl on mobile and 4xl on desktop -->
+                        <h1 class="text-2xl md:text-4xl font-black tracking-tight text-slate-900 leading-tight">
+                            SYAIMA NUR HARLIN <br>
+                            <span class="bg-gradient-to-r from-pastel-pink-500 via-pastel-purple-600 to-pastel-blue-400 bg-clip-text text-transparent">BT SHAMSHUL AZRI</span>
+                        </h1>
+                        <p class="text-sm md:text-base text-pastel-purple-950/80 font-bold tracking-wide">
+                            🎓 A210288 &bull; SOFTWARE ENGINEERING
+                        </p>
                     
                     <!-- LunaLog Summary -->
                     <div class="p-8 bg-white/60 backdrop-blur-md rounded-3xl border border-white/80 shadow-lg hover:shadow-xl transition-shadow max-w-2xl cute-card">
@@ -595,21 +601,22 @@
     </main>
 
    <!-- FOOTER -->
-    <footer class="bg-gradient-to-tr from-pastel-purple-950 to-slate-950 text-slate-400 py-12 mt-24 border-t border-pastel-pink-100/10 relative z-10 w-full">
-        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-sm font-medium">
-            <div class="text-center md:text-left space-y-1">
-                <p class="text-white font-black text-base tracking-wider flex items-center justify-center md:justify-start gap-1">
-                    <span>🌸</span> SYAIMA NUR HARLIN BT SHAMSHUL AZRI
-                </p>
-                <p class="text-xs text-slate-400">Matric: A210288 &bull; Instructor: Dr Nazatul Aini</p>
+        <footer class="bg-gradient-to-tr from-pastel-purple-950 to-slate-950 text-slate-400 py-12 mt-24 border-t border-pastel-pink-100/10 relative z-10 w-full">
+            <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-sm font-medium">
+                <div class="text-center md:text-left space-y-1">
+                    <p class="text-white font-black text-base tracking-wider flex items-center justify-center md:justify-start gap-1">
+                        <span>🌸</span> SYAIMA NUR HARLIN BT SHAMSHUL AZRI
+                    </p>
+                    <p class="text-xs text-slate-400">Matric: A210288 &bull; Instructor: Dr Nazatul Aini</p>
+                </div>
+                <div class="text-center md:text-right space-y-1">
+                    <p>&copy; 2026 Student e-Portfolio. All Rights Reserved.</p>
+                    <p class="text-xs text-slate-400">Created for Software Engineering (SDG 3 Domain)</p>
+                </div>
             </div>
-            <div class="text-center md:text-right space-y-1">
-                <p>&copy; 2026 Student e-Portfolio. All Rights Reserved.</p>
-                <p class="text-xs text-slate-400">Created for Software Engineering (SDG 3 Domain)</p>
-            </div>
-        </div>
-    </footer>
+        </footer>
 
+    </div>
     <!-- MOBILE NAV DRAWER SCRIPT -->
     <script>
         const btn = document.getElementById('mobile-menu-btn');
