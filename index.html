@@ -122,6 +122,38 @@
     <div class="absolute top-[40%] right-[-5%] w-80 h-80 rounded-full bg-pastel-purple-200/40 blur-3xl pointer-events-none animate-float-2"></div>
     <div class="absolute bottom-[20%] left-[-5%] w-96 h-96 rounded-full bg-pastel-blue-200/30 blur-3xl pointer-events-none animate-float-3"></div>
 
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-pastel-pink-100 shadow-sm transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <a href="#home" class="flex items-center gap-2 text-pastel-pink-500 font-black text-lg tracking-wider hover:scale-105 transition-transform">
+                    <span>🌙</span> LUNALOG
+                </a>
+                <div class="hidden md:flex space-x-1">
+                    <a href="#home" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Home</a>
+                    <a href="#labs" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Labs</a>
+                    <a href="#projects" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Projects</a>
+                    <a href="#reflection" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Reflection</a>
+                    <a href="#skills" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Skills</a>
+                    <a href="#resources" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Resources</a>
+                </div>
+                <!-- Mobile Navigation Menu Toggle button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 hover:text-pastel-pink-500 transition-colors focus:outline-none" aria-label="Toggle navigation menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 py-4 space-y-1.5 bg-white/95 rounded-b-2xl">
+                <a href="#home" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Home</a>
+                <a href="#labs" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Labs</a>
+                <a href="#projects" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Projects</a>
+                <a href="#reflection" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Reflection</a>
+                <a href="#skills" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Skills</a>
+                <a href="#resources" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Resources</a>
+            </div>
+        </div>
+    </nav>
+
     <!-- HEADER / HERO SECTION -->
     <header id="home" class="relative overflow-hidden pt-12 pb-24 px-6">
         <!-- Floating emojis for sweet pastel vibes -->
@@ -138,11 +170,12 @@
                         <span class="w-2.5 h-2.5 rounded-full bg-pastel-pink-500 animate-ping"></span>
                         🌸 SDG 3: Good Health & Well-being
                     </span>
-                    <h1 class="text-4xl md:text-6xl font-black tracking-tight text-slate-900 leading-tight">
+                    <!-- Scaled down name sizes to 2xl on mobile and 4xl on desktop -->
+                    <h1 class="text-2xl md:text-4xl font-black tracking-tight text-slate-900 leading-tight">
                         SYAIMA NUR HARLIN <br>
                         <span class="bg-gradient-to-r from-pastel-pink-500 via-pastel-purple-600 to-pastel-blue-400 bg-clip-text text-transparent">BT SHAMSHUL AZRI</span>
                     </h1>
-                    <p class="text-lg md:text-xl text-pastel-purple-950/80 font-bold tracking-wide">
+                    <p class="text-sm md:text-base text-pastel-purple-950/80 font-bold tracking-wide">
                         🎓 A210288 &bull; SOFTWARE ENGINEERING
                     </p>
                     
@@ -183,38 +216,6 @@
             </div>
         </div>
     </header>
-
-    <!-- STICKY NAVIGATION -->
-    <nav class="sticky top-4 z-50 max-w-5xl mx-auto px-4 my-2">
-        <div class="bg-white/70 backdrop-blur-lg border border-white/90 rounded-2xl shadow-lg transition-all duration-300">
-            <div class="flex items-center justify-between h-16 px-6">
-                <a href="#home" class="flex items-center gap-2 text-pastel-pink-500 font-black text-lg tracking-wider hover:scale-105 transition-transform">
-                    <span>🌙</span> LUNALOG
-                </a>
-                <div class="hidden md:flex space-x-1">
-                    <a href="#home" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Home</a>
-                    <a href="#labs" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Labs</a>
-                    <a href="#projects" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Projects</a>
-                    <a href="#reflection" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-pink-500 hover:bg-pastel-pink-50 transition-all">Reflection</a>
-                    <a href="#skills" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-purple-600 hover:bg-pastel-purple-50 transition-all">Skills</a>
-                    <a href="#resources" class="px-3.5 py-2 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:text-pastel-blue-600 hover:bg-pastel-blue-50 transition-all">Resources</a>
-                </div>
-                <!-- Mobile Navigation Menu Toggle button -->
-                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 hover:text-pastel-pink-500 transition-colors focus:outline-none" aria-label="Toggle navigation menu">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                </button>
-            </div>
-            <!-- Mobile Dropdown Menu -->
-            <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 px-6 py-4 space-y-1.5 bg-white/95 rounded-b-2xl">
-                <a href="#home" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Home</a>
-                <a href="#labs" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Labs</a>
-                <a href="#projects" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Projects</a>
-                <a href="#reflection" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-pink-50 hover:text-pastel-pink-500 rounded-xl transition-all">Reflection</a>
-                <a href="#skills" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-purple-50 hover:text-pastel-purple-600 rounded-xl transition-all">Skills</a>
-                <a href="#resources" class="block px-4 py-2 text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-pastel-blue-50 hover:text-pastel-blue-600 rounded-xl transition-all">Resources</a>
-            </div>
-        </div>
-    </nav>
 
     <!-- MAIN BODY SECTIONS -->
     <main class="max-w-6xl mx-auto px-6 py-12 space-y-28">
@@ -367,9 +368,9 @@
                         <div class="space-y-6">
                             <div class="flex items-center gap-2">
                                 <span class="text-xs font-black text-pastel-pink-500 bg-pastel-pink-50 border border-pastel-pink-100 px-3.5 py-1.5 rounded-full uppercase tracking-wider">Project 1</span>
-                                <span class="text-xs font-black text-slate-400">Core Engine Integration</span>
+                                <span class="text-xs font-black text-slate-400">Complete SDG Mobile Application</span>
                             </div>
-                            <h3 class="text-3xl font-black text-slate-900 tracking-tight">LunaLog (Menstrual Tracker Engine)</h3>
+                            <h3 class="text-3xl font-black text-slate-900 tracking-tight">LunaLog</h3>
                             
                             <div>
                                 <h4 class="text-xs font-black text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1.5">
@@ -413,9 +414,9 @@
                         <div class="space-y-6">
                             <div class="flex items-center gap-2">
                                 <span class="text-xs font-black text-pastel-blue-600 bg-pastel-blue-50 border border-pastel-blue-100 px-3.5 py-1.5 rounded-full uppercase tracking-wider">Project 2</span>
-                                <span class="text-xs font-black text-slate-400">Cloud Sync & Smart Sensor Engine</span>
+                                <span class="text-xs font-black text-slate-400">Cloud Sync, APIs & Smart Sensor Integration</span>
                             </div>
-                            <h3 class="text-3xl font-black text-slate-900 tracking-tight">LunaLog Pro</h3>
+                            <h3 class="text-3xl font-black text-slate-900 tracking-tight">LunaLog</h3>
                             
                             <div>
                                 <h4 class="text-xs font-black text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1.5">
@@ -568,7 +569,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="text-pastel-pink-500 text-lg select-none">🍬</span>
-                            <span><strong>Retrofit & OkHttp:</strong> Reliable client libraries parsing daily physical lifestyle advice articles.</span>
+                            <span><strong>Retrofit:</strong> Reliable client libraries parsing daily physical lifestyle advice articles.</span>
                         </li>
                     </ul>
                 </div>
@@ -579,13 +580,14 @@
                         <span class="text-2xl">🤖</span> AI Assistance Attribution
                     </h3>
                     <p class="text-slate-600 text-sm leading-relaxed font-medium">
-                        Artificial Intelligence played an essential role during the development of both the native mobile code base and this customized e-Portfolio website. Large language models (LLMs) were consulted to:
+                        Artificial Intelligence played an essential role during the development. I use Gemini to restructure and optimize my codebases.
                     </p>
-                    <ul class="space-y-3 text-slate-600 text-sm font-medium list-disc pl-5">
-                        <li>Refine Room Database schema modeling for menstrual and emotional logs.</li>
-                        <li>Brainstorm intuitive state hoisting strategies inside Jetpack Compose screens.</li>
-                        <li>Format clean CSS, construct semantic responsive navigation, and polish e-Portfolio copy.</li>
-                    </ul>
+                    <div class="p-4 bg-pastel-purple-50 rounded-2xl border border-pastel-purple-100 space-y-2">
+                        <h4 class="text-xs font-black text-pastel-purple-950 uppercase tracking-wider">💡 What I Learned:</h4>
+                        <ul class="space-y-2.5 text-slate-600 text-xs font-medium list-disc pl-4 leading-relaxed">
+                            <li><strong>Unidirectional Data Flow:</strong> I've learned how state management principles being applied and how to lift states correctly within modular Composable trees.</li>
+                            <li><strong>Architectural Cleanliness:</strong> Learned how to refactor scattered files into isolated, clean MVVM components and structured database layers.</li>
+                        </ul>
                 </div>
             </div>
         </section>
